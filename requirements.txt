@@ -1,0 +1,22 @@
+# Requirements - Praca Inżynierska
+# System Wizyjny do Gier Bitewnych
+# ================================
+
+# YOLO i detekcja obiektów
+ultralytics>=8.0.0
+
+# Przetwarzanie obrazu
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+
+# Obliczenia numeryczne
+numpy>=1.24.0
+
+# Konfiguracja
+pyyaml>=6.0
+
+# Opcjonalne - do wykresów w dokumentacji
+matplotlib>=3.7.0
+
+# Opcjonalne - do zaawansowanego GUI (jeśli będziesz rozbudowywał)
+# PyQt5>=5.15.0
